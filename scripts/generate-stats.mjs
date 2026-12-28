@@ -190,3 +190,19 @@ svg += `  <text class="s" x="928" y="274" text-anchor="end" font-size="8" letter
 mkdirSync(dirname(OUT), { recursive: true });
 writeFileSync(OUT, svg);
 console.log(`wrote ${OUT} (commits=${totalCommits} stars=${totalStars} streak=${current}/${longest} langs=${topLangs.map((l) => l.name).join(",")})`);
+
+// Keep the profile's compact calendar in sync with the statistics panel.
+const end = new Date(today + "T00:00:00Z");
+const calendarCells = [];
+for (let i = 0; i <= 52 * 7 + end.getUTCDay(); i++) {
+  const date = new Date(+end - (52 * 7 + end.getUTCDay() - i) * 86400000).toISOString().slice(0, 10);
+  const count = dayCounts.get(date) || 0;
+  const color = ["242222","6c1016","a8111a","db101c","ff3136"][[1,4,9,20].filter(n => count >= n).length];
+  calendarCells.push(`<rect x="${60 + Math.floor(i / 7) * 16.66}" y="${57 + (i % 7) * 16.66}" width="13.5" height="13.5" rx="1" fill="#${color}"/>`);
+}
+writeFileSync(dirname(OUT) + "/activity.svg", `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 190">
+<rect width="1000" height="190" fill="#080707"/>
+<g font-family="monospace" font-size="18" letter-spacing="3" font-weight="bold">
+<text x="60" y="36" fill="#ff302c">ACTIVITY</text>
+<text x="940" y="36" text-anchor="end" fill="white">${current} DAY STREAK</text></g>
+${calendarCells.join("")}</svg>`);
