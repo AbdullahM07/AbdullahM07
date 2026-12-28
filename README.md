@@ -1,7 +1,7 @@
 <div align="center">
 <img src="assets/selected/intro.png" width="100%" alt="Abdullah Mohamed — Full-stack developer, Cairo, Egypt. Selected work."/><br/>
-<a href="https://openship.io"><img src="assets/selected/openship.png" width="100%" alt="Openship — Self-hosted deployment platform"/></a><br/>
-<a href="https://mindwire.sh"><img src="assets/selected/mindwire.png" width="100%" alt="Mindwire — Tools for building AI products"/></a><br/>
+<a href="https://openship.io"><img src="assets/selected/openship-console.png" width="100%" alt="Openship — Self-hosted deployment platform"/></a><br/>
+<a href="https://github.com/AbdullahM07/mindwire"><img src="assets/selected/mindwire-console.png" width="100%" alt="Mindwire — Tools for building AI products"/></a><br/>
 <a href="https://clincai.com"><img src="assets/selected/clincai.png" width="100%" alt="Clincai — AI-assisted clinic management"/></a><br/>
 <img src="https://raw.githubusercontent.com/AbdullahM07/AbdullahM07/output/activity.svg" width="100%" alt="GitHub contribution calendar and current streak"/>
 </div>
