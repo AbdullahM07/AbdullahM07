@@ -36,7 +36,7 @@
 <img src="assets/hm/section-statistics.svg" alt="04 Statistics" width="100%"/>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/AbdullahM07/AbdullahM07/output/stats.svg" alt="Field record — commits, stars, pull requests, streak and top languages" width="100%"/>
+  <img src="https://raw.githubusercontent.com/AbdullahM07/AbdullahM07/output/stats.svg?v=e644492ad8" alt="Field record — commits, stars, pull requests, streak and top languages" width="100%"/>
 </div>
 
 <br/>
@@ -47,9 +47,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbdullahM07/AbdullahM07/output/github-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbdullahM07/AbdullahM07/output/github-snake.svg"/>
-    <img src="https://raw.githubusercontent.com/AbdullahM07/AbdullahM07/output/github-snake-dark.svg" alt="Contribution surveillance" width="100%"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbdullahM07/AbdullahM07/output/github-snake-dark.svg?v=e644492ad8"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbdullahM07/AbdullahM07/output/github-snake.svg?v=e644492ad8"/>
+    <img src="https://raw.githubusercontent.com/AbdullahM07/AbdullahM07/output/github-snake-dark.svg?v=e644492ad8" alt="Contribution surveillance" width="100%"/>
   </picture>
 </div>
 
